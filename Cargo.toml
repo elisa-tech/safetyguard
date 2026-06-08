@@ -1,0 +1,3 @@
+[workspace]
+members = ["safetyguard", "memfd_ringbuf"]
+resolver = "3"
